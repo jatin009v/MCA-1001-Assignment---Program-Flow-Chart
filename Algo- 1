@@ -1,0 +1,24 @@
+
+1.Write a program to display logic 0 if one reads a character through keyboard otherwise 1.
+
+Alogrithm - 
+
+Start: Begin the process.
+
+Prompt: Ask the user to enter a character.
+
+Read Input: Check the input from the keyboard.
+
+Conditional Check: Is a character present in the input buffer?
+
+If Yes: Proceed to the next step.
+
+If No: Proceed to the alternative step.
+
+Output '0' (if character is present): If a character was read, display the value '0'.
+
+Output '1' (if no character is present): If no character was read, display the value '1'.
+
+End: Terminate the process.
+
+FlowChart - 1 

@@ -1,0 +1,367 @@
+Here are the algorithms and pseudocode for each of your programming problems! Let's break them down step by step. 🚀
+
+3. Exclusive OR (XOR) Operation Between Two Integers
+This program will take two integers as input and perform a bitwise Exclusive OR (XOR) operation on them, then display the result.
+
+Algorithm
+START
+
+READ the first integer, let's call it num1.
+
+READ the second integer, let's call it num2.
+
+PERFORM the bitwise XOR operation between num1 and num2.
+
+STORE the result in a variable, let's call it result.
+
+DISPLAY result.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ num1
+  READ num2
+  result = num1 XOR num2
+  PRINT "The result of the XOR operation is: ", result
+END
+4. Swap Two Variables Without Using a Third Variable
+This program will interchange the values of two variables without the need for an additional temporary variable.
+
+Algorithm
+START
+
+READ the value of the first variable, let's call it a.
+
+READ the value of the second variable, let's call it b.
+
+ADD b to a and store the result back in a (a = a + b).
+
+SUBTRACT b from the new a (which now holds a_original + b_original) and store the result back in b (b = a - b). At this point, b will hold the original value of a.
+
+SUBTRACT the new b (which now holds a_original) from a (which still holds a_original + b_original) and store the result back in a (a = a - b). At this point, a will hold the original value of b.
+
+DISPLAY the new values of a and b.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ a
+  READ b
+  PRINT "Original values: a =", a, ", b =", b
+
+  a = a + b
+  b = a - b
+  a = a - b
+
+  PRINT "Swapped values: a =", a, ", b =", b
+END
+5. Sum and Multiplication of Three Numbers with Curly Braces in If Block
+This program will read three numbers, calculate their sum and multiplication, and display the results. The mention of curly braces in an if block refers to the syntax used in many programming languages (like C, C++, Java, JavaScript) to group multiple statements together. While this specific problem doesn't require an if block, I'll include a simple example of how curly braces are used.
+
+Algorithm
+START
+
+READ the first number, num1.
+
+READ the second number, num2.
+
+READ the third number, num3.
+
+CALCULATE the sum: sum = num1 + num2 + num3.
+
+CALCULATE the product: product = num1 * num2 * num3.
+
+DISPLAY sum.
+
+DISPLAY product.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ num1
+  READ num2
+  READ num3
+
+  sum = num1 + num2 + num3
+  product = num1 * num2 * num3
+
+  PRINT "The sum is: ", sum
+  PRINT "The product is: ", product
+
+  // Example of using curly braces in an if block (not required for this problem's core logic)
+  // IF (num1 > 0) THEN {
+  //   PRINT "num1 is positive."
+  //   PRINT "This is inside the if block."
+  // }
+END
+6. Sum of Three Numbers and Range Check (100-200)
+This program will read three numbers, calculate their sum, and then check if the sum falls within the range of 100 to 200 (inclusive).
+
+Algorithm
+START
+
+READ the first number, a.
+
+READ the second number, b.
+
+READ the third number, c.
+
+CALCULATE the sum: total_sum = a + b + c.
+
+CHECK if total_sum is greater than or equal to 100 AND total_sum is less than or equal to 200.
+
+IF the condition is true, DISPLAY "Sum is in the range of 100 and 200."
+
+ELSE, DISPLAY "Sum is not in the range of 100 and 200."
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ a
+  READ b
+  READ c
+
+  total_sum = a + b + c
+  PRINT "The sum is: ", total_sum
+
+  IF (total_sum >= 100 AND total_sum <= 200) THEN
+    PRINT "Sum is in the range of 100 and 200."
+  ELSE
+    PRINT "Sum is not in the range of 100 and 200."
+END
+7. Roots of Quadratic Equation
+This program will find the roots of a quadratic equation of the form ax 
+2
+ +bx+c=0.
+
+Algorithm
+START
+
+READ the coefficients a, b, and c.
+
+CALCULATE the discriminant: discriminant = b*b - 4*a*c.
+
+CHECK the value of the discriminant:
+
+IF discriminant > 0:
+
+CALCULATE root1 = (-b + SQRT(discriminant)) / (2*a).
+
+CALCULATE root2 = (-b - SQRT(discriminant)) / (2*a).
+
+DISPLAY "Roots are real and distinct: ", root1, " and ", root2.
+
+ELSE IF discriminant == 0:
+
+CALCULATE root = -b / (2*a).
+
+DISPLAY "Roots are real and equal: ", root.
+
+ELSE (discriminant < 0):
+
+CALCULATE real_part = -b / (2*a).
+
+CALCULATE imaginary_part = SQRT(ABS(discriminant)) / (2*a).
+
+DISPLAY "Roots are complex and conjugate: ", real_part, " + ", imaginary_part, "i and ", real_part, " - ", imaginary_part, "i".
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ a, b, c
+
+  discriminant = (b * b) - (4 * a * c)
+
+  IF (discriminant > 0) THEN
+    root1 = (-b + SQRT(discriminant)) / (2 * a)
+    root2 = (-b - SQRT(discriminant)) / (2 * a)
+    PRINT "Roots are real and distinct:"
+    PRINT "Root 1 =", root1
+    PRINT "Root 2 =", root2
+  ELSE IF (discriminant == 0) THEN
+    root = -b / (2 * a)
+    PRINT "Roots are real and equal:"
+    PRINT "Root =", root
+  ELSE
+    real_part = -b / (2 * a)
+    imaginary_part = SQRT(ABS(discriminant)) / (2 * a)
+    PRINT "Roots are complex and conjugate:"
+    PRINT "Root 1 =", real_part, " + ", imaginary_part, "i"
+    PRINT "Root 2 =", real_part, " - ", imaginary_part, "i"
+END
+8. Energy Bill Calculation
+This program will calculate an energy bill based on starting and ending meter readings and a tiered pricing structure.
+
+Algorithm
+START
+
+READ starting_meter_reading.
+
+READ ending_meter_reading.
+
+CALCULATE units_consumed = ending_meter_reading - starting_meter_reading.
+
+INITIALIZE total_bill = 0.
+
+INITIALIZE remaining_units = units_consumed.
+
+CHECK remaining_units against tiers (from highest to lowest rate):
+
+IF remaining_units > 500:
+
+units_in_highest_tier = remaining_units - 500.
+
+total_bill = total_bill + (units_in_highest_tier * 7.50).
+
+remaining_units = 500. (Adjust remaining units to the top of the next lower tier)
+
+IF remaining_units > 200:
+
+units_in_middle_tier = remaining_units - 200.
+
+total_bill = total_bill + (units_in_middle_tier * 5.50).
+
+remaining_units = 200. (Adjust remaining units to the top of the lowest tier)
+
+IF remaining_units > 0:
+
+total_bill = total_bill + (remaining_units * 2.50). (Charge for all remaining units at the lowest rate)
+
+DISPLAY total_bill.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ starting_meter_reading
+  READ ending_meter_reading
+
+  units_consumed = ending_meter_reading - starting_meter_reading
+  total_bill = 0
+  remaining_units = units_consumed
+
+  PRINT "Units consumed: ", units_consumed
+
+  // Calculate bill for units above 500 (Rate: 7.50)
+  IF (remaining_units > 500) THEN
+    units_in_highest_tier = remaining_units - 500
+    total_bill = total_bill + (units_in_highest_tier * 7.50)
+    remaining_units = 500 // Now consider units up to 500
+  END IF
+
+  // Calculate bill for units between 201 and 500 (Rate: 5.50)
+  IF (remaining_units > 200) THEN
+    units_in_middle_tier = remaining_units - 200
+    total_bill = total_bill + (units_in_middle_tier * 5.50)
+    remaining_units = 200 // Now consider units up to 200
+  END IF
+
+  // Calculate bill for units up to 200 (Rate: 2.50)
+  IF (remaining_units > 0) THEN
+    total_bill = total_bill + (remaining_units * 2.50)
+  END IF
+
+  PRINT "Total energy bill: Rs. ", total_bill
+END
+9. Smallest Among Three Numbers
+This program will find the smallest value among three given numbers.
+
+Algorithm
+START
+
+READ the first number, num1.
+
+READ the second number, num2.
+
+READ the third number, num3.
+
+ASSUME num1 is the smallest initially: smallest = num1.
+
+COMPARE num2 with smallest:
+
+IF num2 < smallest, then smallest = num2.
+
+COMPARE num3 with smallest:
+
+IF num3 < smallest, then smallest = num3.
+
+DISPLAY smallest.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ num1
+  READ num2
+  READ num3
+
+  smallest = num1
+
+  IF (num2 < smallest) THEN
+    smallest = num2
+  END IF
+
+  IF (num3 < smallest) THEN
+    smallest = num3
+  END IF
+
+  PRINT "The smallest number is: ", smallest
+END
+10. Leap Year Check
+This program will determine whether a given year is a leap year or not, considering all standard conditions.
+
+Algorithm
+START
+
+READ the year.
+
+CHECK if the year is a leap year using the following conditions:
+
+A year is a leap year if it is perfectly divisible by 4,
+
+EXCEPT for years that are perfectly divisible by 100,
+
+UNLESS the year is also perfectly divisible by 400.
+
+EXPRESS this logic:
+
+IF (year is divisible by 400) OR (year is divisible by 4 AND year is NOT divisible by 100) THEN:
+
+DISPLAY "year is a leap year."
+
+ELSE:
+
+DISPLAY "year is not a leap year."
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ year
+
+  IF ((year MOD 400 == 0) OR ((year MOD 4 == 0) AND (year MOD 100 != 0))) THEN
+    PRINT year, " is a leap year."
+  ELSE
+    PRINT year, " is not a leap year."
+END

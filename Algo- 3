@@ -1,0 +1,27 @@
+3. Exclusive OR (XOR) Operation Between Two Integers
+This program will take two integers as input and perform a bitwise Exclusive OR (XOR) operation on them, then display the result.
+
+Algorithm
+
+START
+
+READ the first integer, let's call it num1.
+
+READ the second integer, let's call it num2.
+
+PERFORM the bitwise XOR operation between num1 and num2.
+
+STORE the result in a variable, let's call it result.
+
+DISPLAY result.
+
+END
+
+Pseudocode- Code snippet
+
+BEGIN
+  READ num1
+  READ num2
+  result = num1 XOR num2
+  PRINT "The result of the XOR operation is: ", result
+END

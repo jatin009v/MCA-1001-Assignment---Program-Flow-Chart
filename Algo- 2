@@ -1,0 +1,15 @@
+Algorithm for Left Bit Shift by Two
+
+START
+
+GET the input data (an integer). Let's call it input_data.
+
+PERFORM the left bit shift operation on input_data by 2 positions. This can be achieved using the bitwise left shift operator (<<) in most programming languages.
+
+result = input_data << 2
+
+STORE the shifted value in a variable, say shifted_data.
+
+DISPLAY shifted_data as the output.
+
+END

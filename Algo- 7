@@ -1,0 +1,63 @@
+7. Roots of Quadratic Equation
+This program will find the roots of a quadratic equation of the form ax 
+2
+ +bx+c=0.
+
+Algorithm
+START
+
+READ the coefficients a, b, and c.
+
+CALCULATE the discriminant: discriminant = b*b - 4*a*c.
+
+CHECK the value of the discriminant:
+
+IF discriminant > 0:
+
+CALCULATE root1 = (-b + SQRT(discriminant)) / (2*a).
+
+CALCULATE root2 = (-b - SQRT(discriminant)) / (2*a).
+
+DISPLAY "Roots are real and distinct: ", root1, " and ", root2.
+
+ELSE IF discriminant == 0:
+
+CALCULATE root = -b / (2*a).
+
+DISPLAY "Roots are real and equal: ", root.
+
+ELSE (discriminant < 0):
+
+CALCULATE real_part = -b / (2*a).
+
+CALCULATE imaginary_part = SQRT(ABS(discriminant)) / (2*a).
+
+DISPLAY "Roots are complex and conjugate: ", real_part, " + ", imaginary_part, "i and ", real_part, " - ", imaginary_part, "i".
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ a, b, c
+
+  discriminant = (b * b) - (4 * a * c)
+
+  IF (discriminant > 0) THEN
+    root1 = (-b + SQRT(discriminant)) / (2 * a)
+    root2 = (-b - SQRT(discriminant)) / (2 * a)
+    PRINT "Roots are real and distinct:"
+    PRINT "Root 1 =", root1
+    PRINT "Root 2 =", root2
+  ELSE IF (discriminant == 0) THEN
+    root = -b / (2 * a)
+    PRINT "Roots are real and equal:"
+    PRINT "Root =", root
+  ELSE
+    real_part = -b / (2 * a)
+    imaginary_part = SQRT(ABS(discriminant)) / (2 * a)
+    PRINT "Roots are complex and conjugate:"
+    PRINT "Root 1 =", real_part, " + ", imaginary_part, "i"
+    PRINT "Root 2 =", real_part, " - ", imaginary_part, "i"
+END

@@ -1,0 +1,35 @@
+4. Swap Two Variables Without Using a Third Variable
+This program will interchange the values of two variables without the need for an additional temporary variable.
+
+Algorithm
+START
+
+READ the value of the first variable, let's call it a.
+
+READ the value of the second variable, let's call it b.
+
+ADD b to a and store the result back in a (a = a + b).
+
+SUBTRACT b from the new a (which now holds a_original + b_original) and store the result back in b (b = a - b). At this point, b will hold the original value of a.
+
+SUBTRACT the new b (which now holds a_original) from a (which still holds a_original + b_original) and store the result back in a (a = a - b). At this point, a will hold the original value of b.
+
+DISPLAY the new values of a and b.
+
+END  
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ a
+  READ b
+  PRINT "Original values: a =", a, ", b =", b
+
+  a = a + b
+  b = a - b
+  a = a - b
+
+  PRINT "Swapped values: a =", a, ", b =", b
+  
+END

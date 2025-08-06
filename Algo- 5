@@ -1,0 +1,41 @@
+5. Sum and Multiplication of Three Numbers with Curly Braces in If Block
+This program will read three numbers, calculate their sum and multiplication, and display the results. The mention of curly braces in an if block refers to the syntax used in many programming languages (like C, C++, Java, JavaScript) to group multiple statements together. While this specific problem doesn't require an if block, I'll include a simple example of how curly braces are used.
+
+Algorithm
+START
+
+READ the first number, num1.
+
+READ the second number, num2.
+
+READ the third number, num3.
+
+CALCULATE the sum: sum = num1 + num2 + num3.
+
+CALCULATE the product: product = num1 * num2 * num3.
+
+DISPLAY sum.
+
+DISPLAY product.
+
+END
+
+Pseudocode - Code snippet
+
+BEGIN
+  READ num1
+  READ num2
+  READ num3
+
+  sum = num1 + num2 + num3
+  product = num1 * num2 * num3
+
+  PRINT "The sum is: ", sum
+  PRINT "The product is: ", product
+
+  // Example of using curly braces in an if block (not required for this problem's core logic)
+  // IF (num1 > 0) THEN {
+  //   PRINT "num1 is positive."
+  //   PRINT "This is inside the if block."
+  // }
+END

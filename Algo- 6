@@ -1,0 +1,38 @@
+6. Sum of Three Numbers and Range Check (100-200)
+This program will read three numbers, calculate their sum, and then check if the sum falls within the range of 100 to 200 (inclusive).
+
+Algorithm
+START
+
+READ the first number, a.
+
+READ the second number, b.
+
+READ the third number, c.
+
+CALCULATE the sum: total_sum = a + b + c.
+
+CHECK if total_sum is greater than or equal to 100 AND total_sum is less than or equal to 200.
+
+IF the condition is true, DISPLAY "Sum is in the range of 100 and 200."
+
+ELSE, DISPLAY "Sum is not in the range of 100 and 200."
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ a
+  READ b
+  READ c
+
+  total_sum = a + b + c
+  PRINT "The sum is: ", total_sum
+
+  IF (total_sum >= 100 AND total_sum <= 200) THEN
+    PRINT "Sum is in the range of 100 and 200."
+  ELSE
+    PRINT "Sum is not in the range of 100 and 200."
+END

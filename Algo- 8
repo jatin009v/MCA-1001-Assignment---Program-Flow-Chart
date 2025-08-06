@@ -1,0 +1,76 @@
+8. Energy Bill Calculation
+This program will calculate an energy bill based on starting and ending meter readings and a tiered pricing structure.
+
+Algorithm
+START
+
+READ starting_meter_reading.
+
+READ ending_meter_reading.
+
+CALCULATE units_consumed = ending_meter_reading - starting_meter_reading.
+
+INITIALIZE total_bill = 0.
+
+INITIALIZE remaining_units = units_consumed.
+
+CHECK remaining_units against tiers (from highest to lowest rate):
+
+IF remaining_units > 500:
+
+units_in_highest_tier = remaining_units - 500.
+
+total_bill = total_bill + (units_in_highest_tier * 7.50).
+
+remaining_units = 500. (Adjust remaining units to the top of the next lower tier)
+
+IF remaining_units > 200:
+
+units_in_middle_tier = remaining_units - 200.
+
+total_bill = total_bill + (units_in_middle_tier * 5.50).
+
+remaining_units = 200. (Adjust remaining units to the top of the lowest tier)
+
+IF remaining_units > 0:
+
+total_bill = total_bill + (remaining_units * 2.50). (Charge for all remaining units at the lowest rate)
+
+DISPLAY total_bill.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ starting_meter_reading
+  READ ending_meter_reading
+
+  units_consumed = ending_meter_reading - starting_meter_reading
+  total_bill = 0
+  remaining_units = units_consumed
+
+  PRINT "Units consumed: ", units_consumed
+
+  // Calculate bill for units above 500 (Rate: 7.50)
+  IF (remaining_units > 500) THEN
+    units_in_highest_tier = remaining_units - 500
+    total_bill = total_bill + (units_in_highest_tier * 7.50)
+    remaining_units = 500 // Now consider units up to 500
+  END IF
+
+  // Calculate bill for units between 201 and 500 (Rate: 5.50)
+  IF (remaining_units > 200) THEN
+    units_in_middle_tier = remaining_units - 200
+    total_bill = total_bill + (units_in_middle_tier * 5.50)
+    remaining_units = 200 // Now consider units up to 200
+  END IF
+
+  // Calculate bill for units up to 200 (Rate: 2.50)
+  IF (remaining_units > 0) THEN
+    total_bill = total_bill + (remaining_units * 2.50)
+  END IF
+
+  PRINT "Total energy bill: Rs. ", total_bill
+END

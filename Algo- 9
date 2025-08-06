@@ -1,0 +1,46 @@
+9. Smallest Among Three Numbers
+This program will find the smallest value among three given numbers.
+
+Algorithm
+START
+
+READ the first number, num1.
+
+READ the second number, num2.
+
+READ the third number, num3.
+
+ASSUME num1 is the smallest initially: smallest = num1.
+
+COMPARE num2 with smallest:
+
+IF num2 < smallest, then smallest = num2.
+
+COMPARE num3 with smallest:
+
+IF num3 < smallest, then smallest = num3.
+
+DISPLAY smallest.
+
+END
+
+Pseudocode
+Code snippet
+
+BEGIN
+  READ num1
+  READ num2
+  READ num3
+
+  smallest = num1
+
+  IF (num2 < smallest) THEN
+    smallest = num2
+  END IF
+
+  IF (num3 < smallest) THEN
+    smallest = num3
+  END IF
+
+  PRINT "The smallest number is: ", smallest
+END
